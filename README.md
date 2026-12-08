@@ -79,8 +79,7 @@ A withdrawal of $600.00 was attempted from each window. One withdrawal succeeded
 After refreshing both windows, the final balance was $460.00.
 
 ## Author
-Naqshband Musafer - 301538509
-
 Naqshband Musafer
+301538509
 Centennial College
 COMP228 - Java Programming
